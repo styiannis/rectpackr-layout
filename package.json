@@ -1,6 +1,6 @@
 {
   "name": "rectpackr-layout",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Best-fit rectangle packing as a custom element: it measures its children, of any size, and packs them again as they resize, arrive or leave.",
   "keywords": [
     "custom-element",
@@ -77,24 +77,24 @@
     "verify": "npm run check-types && npm run lint && npm run build && npm run check-declared-paths && npm run check-dist-loads && npm run check-custom-elements"
   },
   "dependencies": {
-    "best-fit-strip-pack": "^1.2.0"
+    "best-fit-strip-pack": "^1.2.1"
   },
   "devDependencies": {
     "@custom-elements-manifest/analyzer": "^0.11.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "@rollup/plugin-terser": "^1.0.0",
-    "@rollup/plugin-typescript": "^12.3.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-terser": "^1.1.0",
+    "@rollup/plugin-typescript": "^12.4.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.12",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "jsdom": "^28.1.0",
-    "oxlint": "^1.87.0",
-    "prettier": "^3.9.9",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "rollup": "^4.64.0",
     "rollup-plugin-dts": "^6.5.1",
-    "ts-jest": "^29.4.14",
-    "tslib": "^2.8.1",
+    "ts-jest": "^29.4.15",
+    "tslib": "^2.9.1",
     "typescript": "^5.9.3"
   },
   "exports": {
